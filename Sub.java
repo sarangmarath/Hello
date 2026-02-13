@@ -1,10 +1,6 @@
-import java.util.*;
-
 public class Sub {
-    public static void main(String[] args){
-        int a = 10;
-        int b = 20;
 
-        System.out.println(a-b);
+    public int subtractNumbers(int a, int b) {
+        return a - b;
     }
 }
